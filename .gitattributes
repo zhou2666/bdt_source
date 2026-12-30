@@ -1,0 +1,5 @@
+*.pdf binary
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.jpeg binary
+*.png binary
+*.docx binary
